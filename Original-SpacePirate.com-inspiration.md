@@ -1,4 +1,4 @@
-This contains some images of some of the original browser games I used to play inspiring the 4X themes of the game I always enjoyed.
+Here are images of some of the original browser games I used to play inspiring the 4X themes of the game.
 
 ![The original spacepirate.com](https://i.imgur.com/5FeSUPD.jpg)
 
